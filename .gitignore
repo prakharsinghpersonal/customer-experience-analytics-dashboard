@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (keep structure, ignore large files)
+data/*.csv
+data/*.parquet
+data/*.xlsx
+!data/README.md
+
+# Reports (keep structure, ignore generated files)
+reports/*.csv
+reports/*.xlsx
+!reports/executive_summary.md
+
+# Tableau
+*.twbx
+*.twb
+!tableau/README.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
